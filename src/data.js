@@ -35,8 +35,8 @@ export const profile = {
 
 // `to` = animated number, `text` = plain text
 export const stats = [
-  { to: 3, suffix: "", label: "Projects built" },
-  { text: "Dev + Ops", label: "End-to-end delivery" },
+  { to: 3, suffix: "+", label: "Projects built" },
+  { text: "DevOps", label: "End-to-end delivery" },
   { to: 100, suffix: "%", label: "Responsive design" },
 ];
 
