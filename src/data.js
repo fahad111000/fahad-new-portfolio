@@ -2,7 +2,7 @@
 //  EDIT THIS FILE ONLY — all portfolio content lives here.
 //  Leave a link as "" to hide that button.
 //  Tech logos come from the free "devicon" set: just write its slug
-//  (e.g. "docker", "kubernetes"). Use icon: "terminal" for no-logo items.
+//  (e.g. "docker", "kubernetes"). Use icon: "terminal" for no-logo items...
 // ============================================================
 
 export const profile = {
